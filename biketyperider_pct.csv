@@ -1,0 +1,5 @@
+member_casual,rideable_type,bike_rides_pct
+casual,electric_bike,70.85
+casual,classic_bike,29.15
+member,electric_bike,66.83
+member,classic_bike,33.17
